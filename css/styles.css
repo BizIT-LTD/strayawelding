@@ -532,6 +532,19 @@ textarea {
   font-size: 14px;
 }
 
+.footer-credit {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-credit a {
+  color: var(--muted);
+  text-decoration: underline;
+}
+
 @media (max-width: 860px) {
   .menu-toggle {
     display: block;
